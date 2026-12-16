@@ -306,5 +306,13 @@
     "file": "blog/bioimpedancia.html",
     "destino": "site",
     "date": "2026-12-12"
+  },
+  {
+    "kw": "dieta low carb",
+    "slug": "dieta-low-carb",
+    "titulo": "Dieta low carb funciona? Como fazer do jeito certo",
+    "file": "blog/dieta-low-carb.html",
+    "destino": "site",
+    "date": "2026-12-16"
   }
 ]
