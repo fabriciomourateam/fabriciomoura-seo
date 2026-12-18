@@ -314,5 +314,13 @@
     "file": "blog/dieta-low-carb.html",
     "destino": "site",
     "date": "2026-12-16"
+  },
+  {
+    "kw": "wegovy",
+    "slug": "wegovy",
+    "titulo": "Wegovy: o que é, como age e o que esperar",
+    "file": "blog/wegovy.html",
+    "destino": "blogbr",
+    "date": "2026-12-18"
   }
 ]
