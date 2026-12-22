@@ -322,5 +322,13 @@
     "file": "blog/wegovy.html",
     "destino": "blogbr",
     "date": "2026-12-18"
+  },
+  {
+    "kw": "pre treino",
+    "slug": "pre-treino",
+    "titulo": "Pré-treino: o que é, quando tomar e se vale a pena",
+    "file": "blog/pre-treino.html",
+    "destino": "site",
+    "date": "2026-12-22"
   }
 ]
